@@ -23,11 +23,11 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Evalkeeper](https://github.com/seanhudson/evalkeeper) - TypeScript eval harness that compares models on a person-confirmed answer key, with a weekly drift check.
 - [Evidently](https://github.com/evidentlyai/evidently) - Framework for evaluating, testing and monitoring ML and LLM systems, with built-in metrics and test suites.
 - [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) - Framework from the UK AI Security Institute for writing and running LLM evaluations, including agentic and tool-using tasks.
+- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) - Connectors and examples for measuring application and agent outputs, with live measurements requiring the NeoMundi API.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Command-line tool and library for testing prompts, agents and RAG pipelines with assertions, model comparisons and red teaming.
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Library for evaluating retrieval-augmented generation and other LLM applications with reference-free and reference-based metrics.
 - [serum](https://github.com/agentskillspro/serum) - Command-line tool that ranks models on domain test batteries and fails CI on behaviour regressions (maintained by the list authors' affiliates).
 - [TruLens](https://github.com/truera/trulens) - Library for evaluating and tracking LLM experiments and agents with feedback functions on traces.
-- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) — Connectors and runnable examples for measuring application and agent outputs. The resulting signals can be used in a team's review rules; live measurements use the NeoMundi API.
 
 ## Model benchmark harnesses
 
